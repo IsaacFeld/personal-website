@@ -18,5 +18,8 @@
     "@astrojs/sitemap": "^3.7.3",
     "astro": "^7.1.4",
     "astro-snowfall": "^2.0.0"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }
